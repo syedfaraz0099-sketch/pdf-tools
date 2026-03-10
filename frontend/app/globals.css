@@ -1,0 +1,32 @@
+body{
+  background:#0f172a;
+  color:white;
+  font-family:sans-serif;
+  margin:0;
+}
+
+.container{
+  text-align:center;
+  padding:60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,200px);
+  gap:20px;
+  justify-content:center;
+  margin-top:40px;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card:hover{
+  background:#2563eb;
+  transform:scale(1.05);
+}
